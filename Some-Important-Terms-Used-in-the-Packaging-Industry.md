@@ -1,4 +1,4 @@
-If we talk about the packaging industry, then we will find a line of equipment these days. Meant to make the overall process easy and simple, the equipment can be considered as either semi-automated or fully **[automated packaging solutions]**(https://www.accutekpackaging.com). Depending upon your needs or purposes, you may come across many machines that indeed reduce the human power while boosting the productivity. 
+If we talk about the packaging industry, then we will find a line of equipment these days. Meant to make the overall process easy and simple, the equipment can be considered as either semi-automated or fully **[automated packaging solutions](https://www.accutekpackaging.com)**. Depending upon your needs or purposes, you may come across many machines that indeed reduce the human power while boosting the productivity. 
 
 In this article, we will discuss some common yet important terms that are widely used in this industry:
 
