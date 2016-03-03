@@ -12,7 +12,7 @@
 
 <p align="justify">Since your packaging business depends greatly upon the machines you choose, thus make sure you choose the best machines. To make sure that you choose the best machines, you are recommended to visit the company that manufactures industry-leading machines. Also, make sure that your selected company offers you first-rate installation and maintenance service, so that you can take your business to the next level.</p>
 
-In order to choose the best company, you can browse online portals. Since many renowned and reputed packaging machine manufacturers have their online presence over the web, therefore, you can expect to find the best company with ease. Moreover, with just a few clicks, you can search and compare several companies to choose the best one.
+<p align="justify">In order to choose the best company, you can browse online portals. Since many renowned and reputed packaging machine manufacturers have their online presence over the web, therefore, you can expect to find the best company with ease. Moreover, with just a few clicks, you can search and compare several companies to choose the best one.</p>
 
-The author of this article belongs to Accutek Packaging Equipment. Accutek Packaging is a leading packaging machinery manufacture in the U.S. The company takes in pride for offering complete turnkey packaging solutions, including filling machines, capping machines, labeling machines or complete packaging systems. 
+<p align="justify">The author of this article belongs to Accutek Packaging Equipment. Accutek Packaging is a leading packaging machinery manufacture in the U.S. The company takes in pride for offering complete turnkey packaging solutions, including filling machines, capping machines, labeling machines or complete packaging systems.</p> 
 
